@@ -135,8 +135,16 @@ NightWing-Library/
 -ON PROGRESS-
 
 ```md
-![Home](assets/images/home.png)
-![Books](assets/images/books.png)
+![Home](figma/home.png)
+![kategori](figma/kategori.png)
+![login](figma/form-login.png)
+![kontak](figma/kontak.png)
+![tentang](figma/tentang.png)
+![peminjaman](figma/informasi-peminnjaman.png)
+![form-buku](figma/forminput-buku.png)
+![data-anggota](figma/data-anggota.png)
+![profil-sistem](figma/profil-sistem.png) pengembangan
+satu lagi nyusul
 ```
 
 ---
