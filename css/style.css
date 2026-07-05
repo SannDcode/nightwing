@@ -1,0 +1,448 @@
+/* ==============================
+   NIGHTWING LIBRARY
+   style.css
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* ======================
+   NAVBAR
+====================== */
+
+.navbar {
+    background: #1e334d;
+    width: 100%;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    border-right: 1px solid rgba(255,255,255,.1);
+    position: relative; 
+}
+
+.navbar ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    transition: .3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    background: #10233b;
+}
+
+.navbar ul li.nav-right {
+    margin-left: auto;
+    border-left: 1px solid rgba(255,255,255,.1);
+}
+
+.btn-login-container {
+    padding: 7px 15px;
+    display: flex;
+    align-items: center;
+}
+
+.btn-login {
+    background: #10233b;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 4px;
+    padding: 8px 20px !important;
+}
+
+.btn-login:hover {
+    background: #ffffff !important;
+    color: #1e334d !important;
+}
+
+ul.dropdown-content {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    background-color: #1e334d;
+    min-width: 180px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1000;
+    top: 100%;
+    left: 0;
+    transform: translateX(1rem);
+    transition: all .4s ease-in-out;
+}
+
+ul.dropdown-content li {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+li.dropdown:hover ul.dropdown-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0px);
+}
+
+/* ======================
+   CONTAINER
+====================== */
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:25px auto;
+    /* background: #e2e2e2; ea🤪 */
+    /* box-shadow: 0 0 15px rgba(0,0,0,0.2); */
+    border-radius: 20px;
+    padding:25px;
+}
+
+.container h2{
+    margin-top:30px;
+    margin-bottom:10px;
+    color:#222;
+}
+
+.container p{
+    line-height:30px;
+    color:#444;
+    font-size:18px;
+}
+
+.container ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+.container ul li{
+    line-height:32px;
+    font-size:18px;
+}
+
+/* ======================
+   TABLE
+====================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#1e334d;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:10px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+table tr:hover{
+    background:#ececec;
+}
+
+/* ======================
+   FORM
+====================== */
+
+form{
+    margin-top:20px;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=password],
+input[type=date],
+input[type=number],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:16px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* ======================
+   BUTTON
+====================== */
+
+button,
+input[type=submit]{
+    margin-top:20px;
+    background:#1e334d;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:4px;
+    transition:.3s;
+}
+
+button:hover,
+input[type=submit]:hover{
+    background:#0d1d31;
+}
+
+/* ======================
+   CARD
+====================== */
+
+.card{
+    background:#fafafa;
+    border-left:5px solid #1e334d;
+    padding:20px;
+    margin-top:20px;
+}
+
+.tentang {
+    display: flex;
+    gap: 2rem;
+}
+
+.tentang .konten-text {
+    line-height: 5rem;
+}
+
+.tentang .konten-text p {
+    text-align: justify;
+    text-indent: 1.5cm;
+}
+
+.jumbotron {
+    height: 70dvh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../data/img/main.png");
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-size: cover;
+    background-position: center;
+}
+
+.jumbotron h1 {
+    width: 100%;
+    height: 100%;
+    text-align: left;
+    align-content: center;
+    backdrop-filter: blur(10px);
+    font-size: 6rem;
+    /* background-color: rgba(0,0,0,0.5); */
+    padding: 4rem;
+    color:#eaeaea;
+    margin-bottom:20px;
+    text-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.tentang .konten-gambar {
+    height: 500px;
+    width: 1200px;
+    overflow: hidden;
+}
+.tentang .konten-gambar img {
+    object-fit: cover;
+    object-position: center;
+    width: 100%;
+    height: 600px;
+    transform: translateY(-100px);
+}
+
+/* ======================
+   LOGIN
+====================== */
+
+.login-box{
+    width:400px;
+    margin:60px auto;
+    background:white;
+    border:1px solid #ccc;
+    padding:30px;
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* ======================
+   FOOTER
+====================== */
+
+.footer{
+    margin-top:30px;
+    background:#f2f2f2;
+    text-align:center;
+    padding:20px;
+    color:#555;
+    font-size:15px;
+}
+
+/* ======================
+   ALERT
+====================== */
+
+.success{
+    background:#d4edda;
+    color:#155724;
+    padding:10px;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+.error{
+    background:#f8d7da;
+    color:#721c24;
+    padding:10px;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+
+@media(max-width:768px){
+
+.navbar ul {
+    flex-direction: column;
+}
+
+.navbar ul li {
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.navbar ul li.nav-right {
+    margin-left: 0;
+    border-left: none;
+}
+
+/* Membuat dropdown terbuka otomatis atau vertikal di mobile */
+.dropdown-content {
+    position: static;
+    display: block;
+    box-shadow: none;
+    padding-left: 20px;
+    background-color: #152538; /* Sedikit lebih gelap untuk pembeda */
+}
+
+.btn-login-container {
+    padding: 10px 20px;
+}
+
+.btn-login {
+    width: 100%;
+    text-align: center;
+}
+
+.container{
+    width:98%;
+}
+
+.container .jumbotron h1 {
+    font-size: 3rem;
+}
+
+.tentang {
+    flex-direction: column;
+}
+
+.tentang .konten-gambar {
+    width: 100%;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+.login-box{
+    width:95%;
+}
+
+}.status-tersedia{
+    color:green;
+    font-weight:bold;
+}
+
+.status-dipinjam{
+    color:red;
+    font-weight:bold;
+}.status-tersedia{
+    color:green;
+    font-weight:bold;
+}
+
+.status-dipinjam{
+    color:red;
+    font-weight:bold;
+}
+.login-box{
+    width:420px;
+    margin:40px auto;
+    background:#fff;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.error{
+    background:#f8d7da;
+    color:#721c24;
+    padding:10px;
+    margin-bottom:15px;
+    border-radius:5px;
+    text-align:center;
+}
+.success{
+    background:#d4edda;
+    color:#155724;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:5px;
+    border:1px solid #c3e6cb;
+}
